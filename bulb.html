@@ -4,12 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bulb test</title>
+    <link rel="stylesheet" href="./bulb.css">
 </head>
 <body>
-    <img id="bulb" src="./pic_bulboff.gif" alt="" >
-<button onclick="turnOn()">Turn on the light</button>
-<button onclick="turnOff()">Turn turn off the light</button>
 
+    <div class="container">
+        <h2>Bulb On/Off</h2>
+
+        <img id="bulb" src="./pic_bulboff.gif" alt="" >
+
+    <div class="buttons">
+        <button class="btn on" onclick="turnOn()">Turn on the light</button>
+        <button class="btn off" onclick="turnOff()">Turn turn off the light</button>
+    </div>
+</div>
     <script src="./bulb.js"></script>
+
 </body>
 </html>
